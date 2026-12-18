@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemple — demande de devis reçue par e-mail</title>
+<style>
+  body{font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;color:#1b1b1b}
+  label{display:block;margin-top:14px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#555}
+  input,select,textarea{width:100%;padding:10px 0;border:0;border-bottom:1px solid #bbb;font:inherit;background:none}
+  button{margin-top:22px;padding:14px 22px;border:0;background:#1b1b1b;color:#fff;font:inherit;cursor:pointer}
+  .pot{position:absolute;left:-9999px}            /* honeypot hidden from humans / pot de miel caché */
+  #msg{display:none;margin-top:16px}#msg.on{display:block}
+</style>
+</head>
+<body>
+<h1>Demande de devis</h1>
+<form id="form">
+  <label>Votre nom <input name="nom" required autocomplete="name"></label>
+  <label>Téléphone <input name="telephone" required type="tel" autocomplete="tel"></label>
+  <label>Votre commerce <input name="commerce" required></label>
+  <label>Formule
+    <select name="formule" id="formule"><option>Je ne sais pas encore</option><option>Basique — 390 €</option><option>Standard — 590 €</option><option>Plus — 890 €</option></select>
+  </label>
+  <label>Message <textarea name="message" rows="4"></textarea></label>
+  <label class="pot" aria-hidden="true">Adresse <input name="adresse" tabindex="-1" autocomplete="off"></label>
+  <button type="submit">Envoyer ma demande →</button>
+  <p id="msg" role="status"></p>
+</form>
+<script src="../src/formulaire-devis.js"></script>
+</body>
+</html>
