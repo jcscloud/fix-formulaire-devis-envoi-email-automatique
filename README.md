@@ -1,4 +1,5 @@
-# devis-auto-email
+# Fixed: a website quote form that sent nothing → requests now reach the inbox automatically
+### Réparé : le formulaire de devis n'envoyait rien → les demandes arrivent maintenant toutes seules par e-mail
 
 **English** · [Français](#-version-française)
 
@@ -74,6 +75,8 @@ HTML · JavaScript (fetch, FormData) · FormSubmit API · Cloudflare Pages
 ---
 
 ## 🇫🇷 Version française
+
+**Problème résolu :** le formulaire de devis du site affichait une erreur à chaque envoi. Maintenant, chaque demande arrive automatiquement dans la boîte mail, sans serveur.
 
 Les demandes de devis du site **Webpulse** arrivent **directement dans la boîte mail de l'agence**, en quelques
 secondes, sans serveur, sans base de données et sans back-end à maintenir.
